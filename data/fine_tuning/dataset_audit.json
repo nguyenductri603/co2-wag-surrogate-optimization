@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-15T08:46:38.311498",
+  "native_summary_source": "SMSPEC + UNSMRY; no rounded RSM labels",
+  "pareto_cases": 120,
+  "pareto_monthly_rows": 43800,
+  "original_cases": 101,
+  "original_monthly_rows": 36865,
+  "months_per_case": 365,
+  "forecast_start": "2000-01-01",
+  "forecast_end": "2030-06-01",
+  "targets": [
+    "OilRate_stb_day",
+    "CO2ProductionAllPhase_lbmol_day"
+  ],
+  "CO2_label_definition": "Component 1 CO2; all-phase production = FCMPT_1; injection = FCMIT_1; gas-only FCGMT_1 is audit-only.",
+  "retention_definition": "100*(delta FCMIT_1 - delta FCMPT_1)/delta FCMIT_1, increments since 2000-01-01",
+  "RF_definition": "100*FOPT(2030-06-01)/290810022.6; includes pre-WAG oil",
+  "HC_CO2_unit": "DAYS; the legacy checkpoint misleadingly named this HC_CO2_months",
+  "encoder_history": "Native monthly averages for explicit intervals 1970-01-01 through 2000-01-01; all-phase CO2. Legacy report-date values are kept separately for audit and are not substituted into these intervals.",
+  "schedule": "360-day fixed cycle; gas first for HC_CO2_days, then water for 360-HC_CO2_days",
+  "all_controls_matched_to_decks": true,
+  "maximum_absolute_injection_schedule_difference_pct": 0.0005483241113268811,
+  "partitions": {
+    "train": 159,
+    "original_validation_monitor": 21,
+    "not_used": 1,
+    "validation": 20,
+    "audit": 20
+  },
+  "front_HC_distribution": {
+    "90": 93,
+    "120": 18,
+    "180": 2,
+    "210": 1,
+    "150": 6
+  },
+  "case7_uses_current_native_results": true,
+  "previous_results_are_not_mixed_into_labels": true,
+  "native_numerical_cohort_note": "Existing results may include reruns and different solver settings. Source timestamps and comparison to the saved previous campaign are recorded. This extraction does not certify uniform solver settings.",
+  "simulation_jobs_started": 0
+}

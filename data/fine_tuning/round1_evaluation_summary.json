@@ -1,0 +1,338 @@
+{
+  "transfer_initialization_validation_front": {
+    "partition": "transfer_initialization_validation_front",
+    "n_cases": 20,
+    "targets": [
+      "OilRate_stb_day",
+      "CO2ProductionAllPhase_lbmol_day"
+    ],
+    "phase_basis": "CO2_component_1_all_phase",
+    "evaluation_label_basis": "CO2_component_1_all_phase",
+    "model_output_phase_basis": "gas_phase_unadapted_transfer_initialization",
+    "rates": {
+      "OilRate_stb_day": {
+        "n": 7300,
+        "mae": 21.903276721097413,
+        "rmse": 37.674900041963554,
+        "bias": -5.867125287556182,
+        "r2": 0.9563192157298034,
+        "mape_pct_nonzero": 0.7803735975797657,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 201.47645896561335
+      },
+      "CO2ProductionAllPhase_lbmol_day": {
+        "n": 7300,
+        "mae": 191.64615396548388,
+        "rmse": 365.8647978794048,
+        "bias": -33.68970831339678,
+        "r2": 0.988994721895066,
+        "mape_pct_nonzero": 12.028658513168079,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 3304.13427117816
+      }
+    },
+    "terminal": {
+      "RF_terminal_pct": {
+        "n": 20,
+        "mae": 0.05160007716838777,
+        "rmse": 0.0756940061028568,
+        "bias": -0.02246007324579935,
+        "r2": 0.9685116923055092,
+        "mape_pct_nonzero": 0.20403017588781383,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 0.23456318591567893
+      },
+      "CO2_retention_all_phase_pct": {
+        "n": 20,
+        "mae": 1.1890325953586989,
+        "rmse": 1.5533345157199914,
+        "bias": 0.6220521587090169,
+        "r2": 0.9354133430307041,
+        "mape_pct_nonzero": 1.334238106965802,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 2.9885478618736556
+      }
+    },
+    "predicted_injection_basis": "scheduled; true label uses native actual component injection"
+  },
+  "ensemble_validation_front": {
+    "partition": "ensemble_validation_front",
+    "n_cases": 20,
+    "targets": [
+      "OilRate_stb_day",
+      "CO2ProductionAllPhase_lbmol_day"
+    ],
+    "phase_basis": "CO2_component_1_all_phase",
+    "evaluation_label_basis": "CO2_component_1_all_phase",
+    "model_output_phase_basis": "CO2_component_1_all_phase",
+    "rates": {
+      "OilRate_stb_day": {
+        "n": 7300,
+        "mae": 18.608231987176474,
+        "rmse": 28.039992916566362,
+        "bias": 1.6134529901591284,
+        "r2": 0.9758040872906917,
+        "mape_pct_nonzero": 0.638405210928356,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 190.65504562850447
+      },
+      "CO2ProductionAllPhase_lbmol_day": {
+        "n": 7300,
+        "mae": 150.70805431306968,
+        "rmse": 335.84216411748315,
+        "bias": 13.96575440058256,
+        "r2": 0.9907267875289726,
+        "mape_pct_nonzero": 8.324894043872073,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 3741.3949306738214
+      }
+    },
+    "terminal": {
+      "RF_terminal_pct": {
+        "n": 20,
+        "mae": 0.022254122188087956,
+        "rmse": 0.03459859963998376,
+        "bias": 0.006112130056266274,
+        "r2": 0.9934212500238017,
+        "mape_pct_nonzero": 0.08690499536419481,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 0.10747385639542273
+      },
+      "CO2_retention_all_phase_pct": {
+        "n": 20,
+        "mae": 0.33231031424956115,
+        "rmse": 0.4189420525491411,
+        "bias": -0.01832092642988812,
+        "r2": 0.9953019164811686,
+        "mape_pct_nonzero": 0.3942183189845757,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 0.9135737656205549
+      }
+    },
+    "predicted_injection_basis": "scheduled; true label uses native actual component injection"
+  },
+  "transfer_initialization_audit_front": {
+    "partition": "transfer_initialization_audit_front",
+    "n_cases": 20,
+    "targets": [
+      "OilRate_stb_day",
+      "CO2ProductionAllPhase_lbmol_day"
+    ],
+    "phase_basis": "CO2_component_1_all_phase",
+    "evaluation_label_basis": "CO2_component_1_all_phase",
+    "model_output_phase_basis": "gas_phase_unadapted_transfer_initialization",
+    "rates": {
+      "OilRate_stb_day": {
+        "n": 7300,
+        "mae": 20.469786164745972,
+        "rmse": 34.00255855404157,
+        "bias": -6.331020979035572,
+        "r2": 0.9648810240914691,
+        "mape_pct_nonzero": 0.7185513404562608,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 210.8266121455772
+      },
+      "CO2ProductionAllPhase_lbmol_day": {
+        "n": 7300,
+        "mae": 214.0944737010757,
+        "rmse": 420.9316286705813,
+        "bias": -37.012411049321734,
+        "r2": 0.9910087183962405,
+        "mape_pct_nonzero": 11.406299972516793,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 3537.014731070787
+      }
+    },
+    "terminal": {
+      "RF_terminal_pct": {
+        "n": 20,
+        "mae": 0.0434128933206205,
+        "rmse": 0.059366183570829865,
+        "bias": -0.024209950152006422,
+        "r2": 0.9824596562095126,
+        "mape_pct_nonzero": 0.17149020793707864,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 0.16393866634885157
+      },
+      "CO2_retention_all_phase_pct": {
+        "n": 20,
+        "mae": 1.0524091746305693,
+        "rmse": 1.391654356908055,
+        "bias": 0.5243826282029452,
+        "r2": 0.955974116074525,
+        "mape_pct_nonzero": 1.2096977411941605,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 3.1774575234469182
+      }
+    },
+    "predicted_injection_basis": "scheduled; true label uses native actual component injection"
+  },
+  "ensemble_audit_front": {
+    "partition": "ensemble_audit_front",
+    "n_cases": 20,
+    "targets": [
+      "OilRate_stb_day",
+      "CO2ProductionAllPhase_lbmol_day"
+    ],
+    "phase_basis": "CO2_component_1_all_phase",
+    "evaluation_label_basis": "CO2_component_1_all_phase",
+    "model_output_phase_basis": "CO2_component_1_all_phase",
+    "rates": {
+      "OilRate_stb_day": {
+        "n": 7300,
+        "mae": 19.630179593142362,
+        "rmse": 29.408207921071863,
+        "bias": -0.041045031041188826,
+        "r2": 0.9737302603119455,
+        "mape_pct_nonzero": 0.6660112563219545,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 212.8389776169911
+      },
+      "CO2ProductionAllPhase_lbmol_day": {
+        "n": 7300,
+        "mae": 178.923934332738,
+        "rmse": 393.5085246264774,
+        "bias": 20.99653876048637,
+        "r2": 0.9921420950664835,
+        "mape_pct_nonzero": 8.187099424275896,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 4024.1828237073387
+      }
+    },
+    "terminal": {
+      "RF_terminal_pct": {
+        "n": 20,
+        "mae": 0.01554901325677882,
+        "rmse": 0.021393967309228386,
+        "bias": -0.00018817092822693838,
+        "r2": 0.9977220588728041,
+        "mape_pct_nonzero": 0.0605142464108781,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 0.0559394566295488
+      },
+      "CO2_retention_all_phase_pct": {
+        "n": 20,
+        "mae": 0.2606328617729957,
+        "rmse": 0.4107739896525237,
+        "bias": -0.04968159976971407,
+        "r2": 0.996164242090274,
+        "mape_pct_nonzero": 0.3226102731285782,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 1.1069793624463244
+      }
+    },
+    "predicted_injection_basis": "scheduled; true label uses native actual component injection"
+  },
+  "transfer_initialization_original_validation_monitor": {
+    "partition": "transfer_initialization_original_validation_monitor",
+    "n_cases": 21,
+    "targets": [
+      "OilRate_stb_day",
+      "CO2ProductionAllPhase_lbmol_day"
+    ],
+    "phase_basis": "CO2_component_1_all_phase",
+    "evaluation_label_basis": "CO2_component_1_all_phase",
+    "model_output_phase_basis": "gas_phase_unadapted_transfer_initialization",
+    "rates": {
+      "OilRate_stb_day": {
+        "n": 7665,
+        "mae": 28.37093974053931,
+        "rmse": 44.90827801802169,
+        "bias": -6.544046139997064,
+        "r2": 0.9756740877660296,
+        "mape_pct_nonzero": 0.9315011757707483,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 272.3013073429415
+      },
+      "CO2ProductionAllPhase_lbmol_day": {
+        "n": 7665,
+        "mae": 594.5108977040411,
+        "rmse": 1223.1924731051577,
+        "bias": -364.15221352300705,
+        "r2": 0.9897899317425857,
+        "mape_pct_nonzero": 9.783184106736403,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 8471.628260414676
+      }
+    },
+    "terminal": {
+      "RF_terminal_pct": {
+        "n": 21,
+        "mae": 0.060379086607883756,
+        "rmse": 0.0795901976201366,
+        "bias": -0.02498946699737288,
+        "r2": 0.9867412142374875,
+        "mape_pct_nonzero": 0.23178236409036568,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 0.19639701257743525
+      },
+      "CO2_retention_all_phase_pct": {
+        "n": 21,
+        "mae": 1.213765485785312,
+        "rmse": 1.6766473291519577,
+        "bias": 0.9352156985690944,
+        "r2": 0.9766459402272646,
+        "mape_pct_nonzero": 1.7373786521731291,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 4.0373579653545875
+      }
+    },
+    "predicted_injection_basis": "scheduled; true label uses native actual component injection"
+  },
+  "ensemble_original_validation_monitor": {
+    "partition": "ensemble_original_validation_monitor",
+    "n_cases": 21,
+    "targets": [
+      "OilRate_stb_day",
+      "CO2ProductionAllPhase_lbmol_day"
+    ],
+    "phase_basis": "CO2_component_1_all_phase",
+    "evaluation_label_basis": "CO2_component_1_all_phase",
+    "model_output_phase_basis": "CO2_component_1_all_phase",
+    "rates": {
+      "OilRate_stb_day": {
+        "n": 7665,
+        "mae": 26.977558847661896,
+        "rmse": 40.85796988387557,
+        "bias": 3.4559354718330884,
+        "r2": 0.979864153202828,
+        "mape_pct_nonzero": 0.8728233142365517,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 224.2952813143852
+      },
+      "CO2ProductionAllPhase_lbmol_day": {
+        "n": 7665,
+        "mae": 595.9849755587655,
+        "rmse": 1167.8578919100808,
+        "bias": 289.16271392357135,
+        "r2": 0.9906928000257783,
+        "mape_pct_nonzero": 10.424585398453935,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 7898.788142079924
+      }
+    },
+    "terminal": {
+      "RF_terminal_pct": {
+        "n": 21,
+        "mae": 0.028758130161370958,
+        "rmse": 0.0401700344072189,
+        "bias": 0.013207776598039326,
+        "r2": 0.9966225494850898,
+        "mape_pct_nonzero": 0.11152621691700383,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 0.09332234238257797
+      },
+      "CO2_retention_all_phase_pct": {
+        "n": 21,
+        "mae": 1.0102635328508776,
+        "rmse": 1.2117296142672183,
+        "bias": -0.6514075138141097,
+        "r2": 0.9878019505796801,
+        "mape_pct_nonzero": 1.4491543619258394,
+        "mape_included_fraction": 1.0,
+        "max_absolute_error": 2.320212390080158
+      }
+    },
+    "predicted_injection_basis": "scheduled; true label uses native actual component injection"
+  }
+}
