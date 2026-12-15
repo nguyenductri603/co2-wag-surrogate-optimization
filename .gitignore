@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.ckpt
+*.pt
+*.pth
+*.pkl
+*.sqlite3
+*.data
+*.DATA
+*.irf
+*.mrf
+*.out
+*.log
